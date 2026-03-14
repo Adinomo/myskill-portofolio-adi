@@ -4,7 +4,17 @@
         "description": "saya adalah seorang programer",
         "image": "profilepic.jpg",
         "github": "https://github.com/Adinomo",
-        "project": "https://github.com/Adinomo"
-
+        "project": "https://github.com/Adinomo",
+        "bio": "ini adalah biografi ku adi nomo wibowo",
+        "contactmessage":"Hello, here I am",
+        "email": "adinomo58@gmail.com",
+        "phone": "+62 8820 0313 7424",
+        "address":{
+            "street":"Jl ngunut",
+            "city":"Sukoharjo",
+            "state":"Jawa tengah",
+            "zip": "16024"
+        },
+        "resumedownload":"https://github.com/Adinomo"
     }
 }
